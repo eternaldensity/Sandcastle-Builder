@@ -164,6 +164,12 @@
 - Implement hybrid modernization approach (#8)
 - Analyze legacy codebase for modernization overhaul (#1)
 
+### 4.13 Content Too Large
+
+#### ED
+
+- Fixed Baby Blåhaj boost "action" classification to require 10,000 Baby Blåhaj (and ASHF) instead of a regular Blåhaj
+
 ### 4.12 Precondition Failed
 
 #### ED
