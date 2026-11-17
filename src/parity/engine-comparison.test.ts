@@ -537,8 +537,8 @@ describe.skipIf(!hasBrowser)('Engine Comparison', () => {
 
       await modernEngine.dispose();
 
-      // We expect differences at this stage
-      expect(result.counts.critical).toBeGreaterThan(0);
+      // All critical parity gaps are closed
+      expect(result.counts.critical).toBe(0);
     });
   });
 });
