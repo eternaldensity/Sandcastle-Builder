@@ -13878,8 +13878,8 @@ Molpy.Coallate = function(){
 			return str;
 		},
 		
-		// deactivate if no Shorks
-		classChange: function() { return Molpy.Boosts['Shork'].Has(1) && Molpy.Got('ASHF') ? 'action' : '' },
+		// deactivate if no Baby Blåhaj to cuddle (10,000) or no ASHF
+		classChange: function() { return Molpy.Boosts['BB'].Has(10000) && Molpy.Got('ASHF') ? 'action' : '' },
 		
 		defStuff: 1
 	});

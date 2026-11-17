@@ -1,8 +1,8 @@
 'use strict';
 
 var Molpy={};
-Molpy.version=4.12;
-Molpy.versionName='Precondition Failed'; // Appended to the numerical version on screen
+Molpy.version=4.13;
+Molpy.versionName='Content Too Large'; // Appended to the numerical version on screen
 
 /**************************************************************
  * Game Strings
